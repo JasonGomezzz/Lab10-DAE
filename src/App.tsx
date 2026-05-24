@@ -4,8 +4,8 @@ function App() {
   return (
     <main>
       <h1>CineSpoilerS 🎬</h1>
-      <Card title="Jason Gomez" description="Frontend Developer" />
-      <Card title="Red Hot Chilli Peepers" description="Music Band" />
+      <Card title="Diego Nina" description="Frontend Developer" />
+      <Card title="Polyphia" description="Music Band" />
     </main>
   )
 }
